@@ -19,7 +19,7 @@ export function AuthForm({ onSuccess }: AuthFormProps) {
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const [role, setRole] = useState<'creator' | 'buyer'>('creator');
+  const [role, setRole] = useState<'Artisan' | 'buyer'>('Artisan');
 
   const handleAuth = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -102,7 +102,7 @@ export function AuthForm({ onSuccess }: AuthFormProps) {
       <Card className="w-full max-w-md shadow-elegant border-blue-100">
         <CardHeader className="text-center space-y-2">
           <div className="mx-auto w-12 h-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white text-xl font-bold mb-4">
-            🎨
+            
           </div>
           <CardTitle className="text-2xl font-bold text-foreground">Artist Connect</CardTitle>
           <CardDescription className="text-muted-foreground">
